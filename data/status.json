@@ -1,20 +1,20 @@
 {
-  "run_time": "2026-11-28T21:06:25Z",
+  "run_time": "2026-11-29T21:29:09Z",
   "first_run_date": "2026-11-16",
-  "days_with_success": 12,
-  "open": 10950,
-  "new_today": 35,
-  "removed_today": 182,
+  "days_with_success": 13,
+  "open": 10804,
+  "new_today": 24,
+  "removed_today": 178,
   "sources": [
     {
       "name": "Morgan Stanley",
       "ok": true,
-      "count": 1096
+      "count": 1092
     },
     {
       "name": "JPMorganChase",
       "ok": true,
-      "count": 952
+      "count": 943
     },
     {
       "name": "Houlihan Lokey (Campus)",
@@ -29,12 +29,12 @@
     {
       "name": "Fidelity Investments",
       "ok": true,
-      "count": 848
+      "count": 846
     },
     {
       "name": "Northern Trust",
       "ok": true,
-      "count": 655
+      "count": 606
     },
     {
       "name": "Raymond James",
@@ -44,7 +44,7 @@
     {
       "name": "Wells Fargo",
       "ok": true,
-      "count": 1304
+      "count": 1239
     },
     {
       "name": "Texas Capital",
@@ -64,7 +64,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "count": 2053
+      "count": 2054
     },
     {
       "name": "Walmart",
@@ -74,7 +74,7 @@
     {
       "name": "Tyson Foods",
       "ok": true,
-      "count": 696
+      "count": 694
     },
     {
       "name": "J.B. Hunt",
@@ -84,7 +84,7 @@
     {
       "name": "Ameriprise Financial",
       "ok": true,
-      "count": 191
+      "count": 175
     },
     {
       "name": "Allworth Financial",
