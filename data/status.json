@@ -1,60 +1,60 @@
 {
-  "run_time": "2026-11-29T21:29:09Z",
+  "run_time": "2026-11-30T20:06:46Z",
   "first_run_date": "2026-11-16",
-  "days_with_success": 13,
-  "open": 10804,
-  "new_today": 24,
-  "removed_today": 178,
+  "days_with_success": 14,
+  "open": 10524,
+  "new_today": 315,
+  "removed_today": 700,
   "sources": [
     {
       "name": "Morgan Stanley",
       "ok": true,
-      "count": 1092
+      "count": 1087
     },
     {
       "name": "JPMorganChase",
       "ok": true,
-      "count": 943
+      "count": 915
     },
     {
       "name": "Houlihan Lokey (Campus)",
       "ok": true,
-      "count": 46
+      "count": 44
     },
     {
       "name": "Houlihan Lokey (Lateral)",
       "ok": true,
-      "count": 92
+      "count": 91
     },
     {
       "name": "Fidelity Investments",
       "ok": true,
-      "count": 846
+      "count": 841
     },
     {
       "name": "Northern Trust",
       "ok": true,
-      "count": 606
+      "count": 615
     },
     {
       "name": "Raymond James",
       "ok": true,
-      "count": 305
+      "count": 301
     },
     {
       "name": "Wells Fargo",
       "ok": true,
-      "count": 1239
+      "count": 1083
     },
     {
       "name": "Texas Capital",
       "ok": true,
-      "count": 108
+      "count": 109
     },
     {
       "name": "Mercer Advisors",
       "ok": true,
-      "count": 96
+      "count": 100
     },
     {
       "name": "Brighton Jones",
@@ -64,7 +64,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "count": 2054
+      "count": 2028
     },
     {
       "name": "Walmart",
@@ -74,7 +74,7 @@
     {
       "name": "Tyson Foods",
       "ok": true,
-      "count": 694
+      "count": 624
     },
     {
       "name": "J.B. Hunt",
@@ -84,7 +84,7 @@
     {
       "name": "Ameriprise Financial",
       "ok": true,
-      "count": 175
+      "count": 179
     },
     {
       "name": "Allworth Financial",
@@ -94,7 +94,7 @@
     {
       "name": "Farther",
       "ok": true,
-      "count": 38
+      "count": 37
     },
     {
       "name": "Bellwether",
