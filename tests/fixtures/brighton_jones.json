@@ -1,0 +1,54 @@
+{
+ "source": {
+  "name": "Brighton Jones",
+  "tier": "target",
+  "ats": "lever",
+  "company": "brightonjones"
+ },
+ "pages": [
+  [
+   {
+    "id": "4fd088e5-06a0-4368-819a-632fd9be56ea",
+    "text": "Administrative Operations Specialist",
+    "categories": {
+     "commitment": "Full-time",
+     "location": "Scottsdale, AZ",
+     "team": "Client Experience",
+     "allLocations": [
+      "Scottsdale, AZ"
+     ]
+    },
+    "createdAt": 1782145665678,
+    "hostedUrl": "https://jobs.lever.co/brightonjones/4fd088e5-06a0-4368-819a-632fd9be56ea"
+   },
+   {
+    "id": "1b2bc8f1-af38-4ddd-9b85-ca7b266c614a",
+    "text": "Advisor - Chicago",
+    "categories": {
+     "commitment": "Full-time",
+     "location": "Chicago, IL",
+     "team": "Client Service",
+     "allLocations": [
+      "Chicago, IL"
+     ]
+    },
+    "createdAt": 1775861437705,
+    "hostedUrl": "https://jobs.lever.co/brightonjones/1b2bc8f1-af38-4ddd-9b85-ca7b266c614a"
+   },
+   {
+    "id": "48f24fc9-be22-40c2-96f8-7e71322e7a61",
+    "text": "Advisor - Dallas",
+    "categories": {
+     "commitment": "Full-time",
+     "location": "Dallas, TX",
+     "team": "Client Service",
+     "allLocations": [
+      "Dallas, TX"
+     ]
+    },
+    "createdAt": 1775861269754,
+    "hostedUrl": "https://jobs.lever.co/brightonjones/48f24fc9-be22-40c2-96f8-7e71322e7a61"
+   }
+  ]
+ ]
+}

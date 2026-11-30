@@ -1,0 +1,47 @@
+{
+ "source": {
+  "name": "J.B. Hunt",
+  "tier": "safety",
+  "ats": "workday",
+  "tenant": "jbhunt",
+  "hosts": [
+   "jbhunt.wd501.myworkdayjobs.com",
+   "jbhunt.wd5.myworkdayjobs.com"
+  ],
+  "site": "Careers"
+ },
+ "pages": [
+  {
+   "total": 405,
+   "jobPostings": [
+    {
+     "title": "Distribution Coordinator II",
+     "externalPath": "/job/Romeoville-IL---1100-West-Airport-Road/Distribution-Coordinator-II_00654175",
+     "locationsText": "Romeoville, IL - 1100 West Airport Road",
+     "postedOn": "Posted 2 Days Ago",
+     "bulletFields": [
+      "00654175"
+     ]
+    },
+    {
+     "title": "Trailer Technician",
+     "externalPath": "/job/Chicago-IL---3642-W-47th-Str/Trailer-Technician_00625071",
+     "locationsText": "Chicago, IL - 3642 W. 47th Str",
+     "postedOn": "Posted 2 Days Ago",
+     "bulletFields": [
+      "00625071"
+     ]
+    },
+    {
+     "title": "Tractor Mechanic",
+     "externalPath": "/job/Olathe-KS---10515-S-K-7-Hwy/Tractor-Mechanic_00621663",
+     "locationsText": "Olathe, KS - 10515 S K 7 Hwy",
+     "postedOn": "Posted 2 Days Ago",
+     "bulletFields": [
+      "00621663"
+     ]
+    }
+   ]
+  }
+ ]
+}

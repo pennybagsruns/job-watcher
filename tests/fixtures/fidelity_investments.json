@@ -1,0 +1,46 @@
+{
+ "source": {
+  "name": "Fidelity Investments",
+  "tier": "target",
+  "ats": "workday",
+  "tenant": "fmr",
+  "hosts": [
+   "fmr.wd1.myworkdayjobs.com"
+  ],
+  "site": "FidelityCareers"
+ },
+ "pages": [
+  {
+   "total": 846,
+   "jobPostings": [
+    {
+     "title": "Relationship Manager  - Chandler, AZ",
+     "externalPath": "/job/Chandler-AZ/Relationship-Manager----Chandler--AZ_2138414",
+     "locationsText": "Chandler, AZ",
+     "postedOn": "Posted 9 Days Ago",
+     "bulletFields": [
+      "2138414"
+     ]
+    },
+    {
+     "title": "Financial Planning Consultant - Westlake, TX",
+     "externalPath": "/job/Westlake-TX/Financial-Planning-Consultant---Westlake--TX_2128556-1",
+     "locationsText": "Westlake, TX",
+     "postedOn": "Posted 30+ Days Ago",
+     "bulletFields": [
+      "2128556"
+     ]
+    },
+    {
+     "title": "Senior Pension Administrator - Core Market Defined Benefits",
+     "externalPath": "/job/Covington-KY/Senior-Pension-Administrator---Core-Market-Defined-Benefits_2133766-1",
+     "locationsText": "Covington, KY",
+     "postedOn": "Posted 30+ Days Ago",
+     "bulletFields": [
+      "2133766"
+     ]
+    }
+   ]
+  }
+ ]
+}

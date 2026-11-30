@@ -1,0 +1,44 @@
+{
+ "source": {
+  "name": "Allworth Financial",
+  "tier": "safety",
+  "ats": "greenhouse",
+  "token": "allworthfinancial"
+ },
+ "pages": [
+  {
+   "jobs": [
+    {
+     "id": 8896009002,
+     "title": "Associate Advisor",
+     "location": {
+      "name": "Dallas, Texas, United States"
+     },
+     "first_published": "2026-10-23T12:18:26-04:00",
+     "absolute_url": "https://job-boards.greenhouse.io/allworthfinancial/jobs/8896009002",
+     "updated_at": "2026-11-18T17:18:23-05:00"
+    },
+    {
+     "id": 8924183002,
+     "title": "Branch Office Administrator",
+     "location": {
+      "name": "220 Norwood Park South, Norwood, MA 02062"
+     },
+     "first_published": "2026-10-29T14:49:56-04:00",
+     "absolute_url": "https://job-boards.greenhouse.io/allworthfinancial/jobs/8924183002",
+     "updated_at": "2026-11-18T17:18:23-05:00"
+    },
+    {
+     "id": 8918189002,
+     "title": "Controller",
+     "location": {
+      "name": "Dallas, Texas, United States"
+     },
+     "first_published": "2026-10-26T17:55:22-04:00",
+     "absolute_url": "https://job-boards.greenhouse.io/allworthfinancial/jobs/8918189002",
+     "updated_at": "2026-11-18T17:18:23-05:00"
+    }
+   ]
+  }
+ ]
+}

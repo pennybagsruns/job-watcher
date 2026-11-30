@@ -10,8 +10,8 @@ changes, and publishes the result to a website.
 
 **Live site:** https://pennybagsruns.github.io/job-watcher/
 
-- **Today**: the last run, the status of every board, the day's counts, my shortlist (with a status for each starred job, such as Applied or Interviewing, and a warning when one is taken down), and the new and removed postings.
-- **Browse**: every open posting, filtered by role, area (United States, Dallas–Fort Worth, Northwest Arkansas or anywhere), employer, location and days open, with title search, a sort by first-seen date, apply links and a starred shortlist. Filters, the shortlist and statuses are saved in the browser.
+- **Today**: the last run, the status of every board, the day's counts, my shortlist (with a status for each starred job, such as Applied or Interviewing, and a warning when one is taken down), and every new and removed posting in the latest run, with an optional area filter.
+- **Browse**: every open posting, filtered by role, area (anywhere, United States, Dallas–Fort Worth or Northwest Arkansas), employer, location and days open, with title search, a sort by first-seen date, apply links and a starred shortlist. Filters, the shortlist and statuses are saved in the browser.
 - **Market**: six findings computed in the browser from the history file.
 
 The site installs as an app (look for **Install app** in the top bar, or the install icon in the address bar) and still opens offline with the last data it loaded.
@@ -82,8 +82,10 @@ Oracle; board token for Greenhouse; company for Lever) are in `check_sources.py`
    One failed source never stops the run.
 2. `build.py` rebuilds `data/history.csv` from the raw files alone.
 3. `status.py` writes `data/status.json`.
-4. `issue.py` opens an Issue titled with the date listing the new and removed
-   postings with links (every day, even with no changes) and closes the previous day's issue.
+4. `issue.py` opens an Issue titled with the date listing every new and removed
+   posting with a link (every day, even with no changes) and closes the previous
+   day's issue. GitHub limits an issue to 65,536 characters, so on a busy day the
+   list continues in comments on the same issue.
 5. The workflow commits the raw files, the history file and the status file.
 
 Dates are UTC (`YYYY-MM-DD`); each run uses the UTC date of the moment it runs. A
@@ -127,9 +129,11 @@ python -m pip install pytest
 python -m pytest
 ```
 
-The tests cover the conversion of each applicant tracking system to the common
-columns, the title rule, and the first-seen, last-seen, removed and reopened
-logic. `.github/workflows/tests.yml` runs them on every push.
+The tests cover the conversion of every one of the 19 sources to the common
+columns (using real sample postings saved in `tests/fixtures/`), each applicant
+tracking system's parser, the title rule, the first-seen, last-seen, removed and
+reopened logic, and the daily issue listing every posting.
+`.github/workflows/tests.yml` runs them on every push.
 
 ## Running the site locally
 
@@ -148,9 +152,12 @@ Then open http://localhost:8000. The pages read `data/history.csv` and
 | `fetch.py` | Downloads every posting from every source and saves the raw responses to `data/raw/<date>/`. |
 | `build.py` | Rebuilds `data/history.csv` from the raw files; holds the parsers for each ATS and the title rule. |
 | `status.py` | Writes `data/status.json` for the latest run. |
-| `issue.py` | Opens or updates the daily GitHub Issue and closes the previous one. |
+| `issue.py` | Opens or updates the daily GitHub Issue (continuing long lists in comments) and closes the previous one. |
 | `tests/conftest.py` | Test setup: a scratch data folder and helpers that write raw files. |
 | `tests/test_convert.py` | Tests converting Workday, Oracle, Greenhouse and Lever postings to the common columns. |
+| `tests/test_sources.py` | Tests that every source on the watch list converts to the common columns and builds history rows. |
+| `tests/fixtures/<source>.json` | A few real postings from each source's raw file, used by `test_sources.py`. |
+| `tests/test_issue.py` | Tests that the daily issue lists every posting with a link, continuing in comments on big days. |
 | `tests/test_title_rule.py` | Tests the in-role title rule. |
 | `tests/test_history.py` | Tests first-seen, last-seen, removed, reopened, first-run and reproducibility. |
 | `.github/workflows/daily.yml` | Daily run: fetch, build, status, issue, commit. |

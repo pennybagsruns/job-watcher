@@ -1,0 +1,44 @@
+{
+ "source": {
+  "name": "Farther",
+  "tier": "safety",
+  "ats": "greenhouse",
+  "token": "fartherfinance"
+ },
+ "pages": [
+  {
+   "jobs": [
+    {
+     "id": 4740893005,
+     "title": "401k Operations Associate",
+     "location": {
+      "name": "Hybrid - Dallas, TX"
+     },
+     "first_published": "2026-10-06T17:59:11-04:00",
+     "absolute_url": "https://job-boards.greenhouse.io/fartherfinance/jobs/4740893005",
+     "updated_at": "2026-11-23T12:27:51-05:00"
+    },
+    {
+     "id": 4726992005,
+     "title": "Accounting Associate",
+     "location": {
+      "name": "Hybrid - Irving, TX"
+     },
+     "first_published": "2026-08-24T14:35:47-04:00",
+     "absolute_url": "https://job-boards.greenhouse.io/fartherfinance/jobs/4726992005",
+     "updated_at": "2026-11-23T12:27:51-05:00"
+    },
+    {
+     "id": 4677579005,
+     "title": "Advisor Business Development Associate",
+     "location": {
+      "name": "Hybrid -  Dallas"
+     },
+     "first_published": "2026-10-05T13:18:33-04:00",
+     "absolute_url": "https://job-boards.greenhouse.io/fartherfinance/jobs/4677579005",
+     "updated_at": "2026-11-23T12:27:51-05:00"
+    }
+   ]
+  }
+ ]
+}

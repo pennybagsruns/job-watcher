@@ -1,0 +1,64 @@
+{
+ "source": {
+  "name": "Bellwether",
+  "tier": "safety",
+  "ats": "lever",
+  "company": "bellwetheram-2"
+ },
+ "pages": [
+  [
+   {
+    "id": "66a299c5-97b0-401f-b4da-08909d29683c",
+    "text": "Associate, Asset Management",
+    "categories": {
+     "commitment": "Full-time",
+     "department": "Asset Management",
+     "location": "Dallas, TX",
+     "team": "Asset Management",
+     "allLocations": [
+      "Dallas, TX",
+      "Los Angeles, CA"
+     ]
+    },
+    "createdAt": 1784736116997,
+    "hostedUrl": "https://jobs.lever.co/bellwetheram-2/66a299c5-97b0-401f-b4da-08909d29683c",
+    "salaryRange": {
+     "max": 130000,
+     "currency": "USD",
+     "interval": "per-year-salary",
+     "min": 115000
+    }
+   },
+   {
+    "id": "254c4b42-7cb7-4c32-893c-dffe8cb2a280",
+    "text": "Associate, Equity",
+    "categories": {
+     "commitment": "Full-time",
+     "department": "Equity Asset Management",
+     "location": "Dallas, TX",
+     "team": "Equity Asset Management",
+     "allLocations": [
+      "Dallas, TX"
+     ]
+    },
+    "createdAt": 1740519070866,
+    "hostedUrl": "https://jobs.lever.co/bellwetheram-2/254c4b42-7cb7-4c32-893c-dffe8cb2a280"
+   },
+   {
+    "id": "2787cb93-c915-4ba0-bb3a-70def7d09c19",
+    "text": "Senior Analyst, Asset Management",
+    "categories": {
+     "commitment": "Full-time",
+     "department": "Asset Management",
+     "location": "Dallas, TX",
+     "team": "Asset Management",
+     "allLocations": [
+      "Dallas, TX"
+     ]
+    },
+    "createdAt": 1792451195971,
+    "hostedUrl": "https://jobs.lever.co/bellwetheram-2/2787cb93-c915-4ba0-bb3a-70def7d09c19"
+   }
+  ]
+ ]
+}

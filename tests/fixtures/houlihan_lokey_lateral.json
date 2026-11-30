@@ -1,0 +1,47 @@
+{
+ "source": {
+  "name": "Houlihan Lokey (Lateral)",
+  "tier": "reach",
+  "ats": "workday",
+  "tenant": "hl",
+  "hosts": [
+   "hl.wd1.myworkdayjobs.com"
+  ],
+  "site": "Lateral"
+ },
+ "pages": [
+  {
+   "total": 92,
+   "jobPostings": [
+    {
+     "title": "Financial Analyst, Media, Sports and Entertainment - Valuation Advisory Services",
+     "externalPath": "/job/Los-Angeles-CA-USA/Financial-Analyst--Media--Sports-and-Entertainment---Valuation-Advisory-Services_R3639",
+     "locationsText": "Los Angeles, CA, USA",
+     "postedOn": "Posted 30+ Days Ago",
+     "bulletFields": [
+      "R3639",
+      "Spotlight Job"
+     ]
+    },
+    {
+     "title": "Investment Banking Analyst | Industrials",
+     "externalPath": "/job/New-York-NY-USA/Investment-Banking-Analyst---Industrials_R3765",
+     "locationsText": "New York, NY, USA",
+     "postedOn": "Posted 4 Days Ago",
+     "bulletFields": [
+      "R3765"
+     ]
+    },
+    {
+     "title": "Investment Banking Senior Analyst | Technology",
+     "externalPath": "/job/New-York-NY-USA/Investment-Banking-Senior-Analyst---Technology_R3739",
+     "locationsText": "New York, NY, USA",
+     "postedOn": "Posted 4 Days Ago",
+     "bulletFields": [
+      "R3739"
+     ]
+    }
+   ]
+  }
+ ]
+}

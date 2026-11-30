@@ -4,7 +4,7 @@
 
 (async () => {
   const { esc, fmt, fmtDay, daysBetween, Shortlist, starButton, wireStars, safeUrl, areaById, areaOptions,
-          isStub, Prefs, stageSelect, wireStages } = JW;
+          titleOf, Prefs, stageSelect, wireStages } = JW;
   const PAGE = 100;
 
   const tbody = document.getElementById("results");
@@ -23,16 +23,13 @@
   JW.showOffline(status);
 
   for (const r of rows) r.daysOpen = daysBetween(r.first_seen, r.isOpen ? latest : r.removed_date);
-  const open = rows.filter((r) => r.isOpen && !isStub(r));
-  const stubCount = rows.filter((r) => r.isOpen && isStub(r)).length;
-  if (stubCount) document.getElementById("saved-note").textContent =
-    `Your filters are saved in this browser. ${fmt(stubCount)} postings with no title on their board are hidden.`;
+  const open = rows.filter((r) => r.isOpen);
   const byId = new Map(rows.map((r) => [r.posting_id, r]));
 
   // ---------------------------------------------------------------- filter controls
   // Filters are remembered between visits; the area is shared with the Today page.
   const DEFAULTS = { scope: "role", q: "", employer: "", location: "", days: "", sort: "new", starred: false };
-  const state = { ...DEFAULTS, ...Prefs.get("browse", {}), area: Prefs.get("area", "us"), limit: PAGE };
+  const state = { ...DEFAULTS, ...Prefs.get("browse", {}), area: Prefs.get("area", "any"), limit: PAGE };
   const save = () => {
     const { limit, area, ...rest } = state;
     Prefs.set("browse", rest);
@@ -71,7 +68,7 @@
   $("sort").addEventListener("change", (e) => update({ sort: e.target.value }));
   $("starred").addEventListener("change", (e) => update({ starred: e.target.checked }));
   $("area").addEventListener("change", (e) => update({ area: e.target.value }));
-  $("clear").addEventListener("click", () => update({ ...DEFAULTS, area: "us" }));
+  $("clear").addEventListener("click", () => update({ ...DEFAULTS, area: "any" }));
   moreBtn.addEventListener("click", () => { state.limit += PAGE; render(); });
   wireStars(tbody);
   wireStages(tbody);
@@ -109,7 +106,7 @@
       : esc(fmtDay(r.first_seen));
     return `<tr>
       <td class="star-cell">${starButton(r, st.has(r.posting_id))}</td>
-      <td class="posting"><a class="post-title" href="${esc(safeUrl(r.url))}" target="_blank" rel="noopener">${esc(r.title || "Title not listed")}</a>${gone}
+      <td class="posting"><a class="post-title" href="${esc(safeUrl(r.url))}" target="_blank" rel="noopener">${esc(titleOf(r))}</a>${gone}
         <div class="post-meta"><span class="emp">${esc(r.employer)}</span>${role}</div>
         ${state.starred ? stageSelect(r) : ""}</td>
       <td class="loc">${esc(r.location || "Not listed")}</td>

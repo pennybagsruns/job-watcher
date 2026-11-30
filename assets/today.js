@@ -4,7 +4,7 @@
 
 (async () => {
   const { esc, fmt, plural, fmtDay, fmtLongDay, fmtRunTime, ago, Shortlist, starButton, wireStars,
-          safeUrl, Prefs, areaById, areaOptions, isStub, STAGES, Stage, stageSelect, wireStages } = JW;
+          safeUrl, Prefs, areaById, areaOptions, isStub, titleOf, STAGES, Stage, stageSelect, wireStages } = JW;
   const SHOW_FIRST = 20;
 
   let data;
@@ -29,7 +29,8 @@
 
   const isNew = (r) => r.first_seen === latest && !r.firstRun;
   const isGone = (r) => r.status === "removed" && r.removed_date === latest;
-  const order = (a, b) => (b.inRole - a.inRole) || a.employer.localeCompare(b.employer) || a.title.localeCompare(b.title);
+  const order = (a, b) => (b.inRole - a.inRole) || (isStub(a) - isStub(b)) ||
+    a.employer.localeCompare(b.employer) || a.title.localeCompare(b.title);
   const allNew = rows.filter(isNew).sort(order);
   const allGone = rows.filter(isGone).sort(order);
 
@@ -55,7 +56,7 @@
         ? `<span class="open-tag">Still open, first seen ${esc(fmtDay(r.first_seen))}</span>`
         : `<span class="down-tag">Taken down ${esc(fmtDay(r.removed_date))}</span>`;
       return `<li class="post">${starButton(r, true)}
-        <div><a class="post-title" href="${esc(safeUrl(r.url))}" target="_blank" rel="noopener">${esc(r.title || "Title not listed")}</a>
+        <div><a class="post-title" href="${esc(safeUrl(r.url))}" target="_blank" rel="noopener">${esc(titleOf(r))}</a>
         <div class="post-meta"><span class="emp">${esc(r.employer)}</span>${r.location ? `<span>${esc(r.location)}</span>` : ""}${state}</div></div>
         ${stageSelect(r)}</li>`;
     }).join("")}</ul>`;
@@ -69,7 +70,7 @@
     const loc = r.location ? `<span class="loc">${esc(r.location)}</span>` : "";
     const tag = r.inRole ? '<span class="role-tag">My role</span>' : "<span></span>";
     return `<li class="post">${starButton(r, starred.has(r.posting_id))}
-      <div><a class="post-title" href="${esc(safeUrl(r.url))}" target="_blank" rel="noopener">${esc(r.title)}</a>
+      <div><a class="post-title" href="${esc(safeUrl(r.url))}" target="_blank" rel="noopener">${esc(titleOf(r))}</a>
       <div class="post-meta"><span class="emp">${esc(r.employer)}</span>${loc}</div></div>${tag}</li>`;
   }
 
@@ -110,20 +111,19 @@
   wireStars(goneEl, renderShortlist);
 
   const areaSel = document.getElementById("today-area");
-  let area = Prefs.get("area", "us");
+  let area = Prefs.get("area", "any");
   areaSel.innerHTML = areaOptions(area);
 
   function renderLists() {
     const a = areaById(area);
-    const keep = (r) => !isStub(r) && a.test(r.location);
+    const keep = (r) => a.test(r.location);
     const n = allNew.filter(keep), g = allGone.filter(keep);
-    const where = area === "any" ? "anywhere" : `in ${a.name}`;
-    renderList(newEl, n, document.getElementById("new-count"), `No new postings ${where} in the latest run.`);
-    renderList(goneEl, g, document.getElementById("gone-count"), `No postings came down ${where} in the latest run.`);
-    const stubs = allNew.filter(isStub).length + allGone.filter(isStub).length;
+    const where = area === "any" ? "" : ` in ${a.name}`;
+    renderList(newEl, n, document.getElementById("new-count"), `No new postings${where} in the latest run.`);
+    renderList(goneEl, g, document.getElementById("gone-count"), `No postings came down${where} in the latest run.`);
     document.getElementById("area-note").textContent = area === "any"
-      ? (stubs ? `${fmt(stubs)} without a title are hidden.` : "")
-      : `${fmt(allNew.length)} new and ${fmt(allGone.length)} removed everywhere.`;
+      ? "Every new and removed posting in the latest run."
+      : `Showing ${fmt(n.length)} of ${fmt(allNew.length)} new and ${fmt(g.length)} of ${fmt(allGone.length)} removed.`;
   }
   areaSel.addEventListener("change", () => { area = areaSel.value; Prefs.set("area", area); renderLists(); });
   renderLists();

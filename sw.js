@@ -2,7 +2,7 @@
    Online: pages and data files always come from the network (and the copy is saved).
    Offline: the last saved copy is served instead. */
 
-const CACHE = "job-watcher-v2";
+const CACHE = "job-watcher-v3";
 const SHELL = [
   "./",
   "index.html",

@@ -1,0 +1,46 @@
+{
+ "source": {
+  "name": "Houlihan Lokey (Campus)",
+  "tier": "reach",
+  "ats": "workday",
+  "tenant": "hl",
+  "hosts": [
+   "hl.wd1.myworkdayjobs.com"
+  ],
+  "site": "Campus"
+ },
+ "pages": [
+  {
+   "total": 46,
+   "jobPostings": [
+    {
+     "title": "2027 Financial Analyst, Corporate Valuation Advisory Services, Complex Securities - Multiple Locations",
+     "externalPath": "/job/New-York-NY-USA/XMLNAME-2027-Financial-Analyst--Corporate-Valuation-Advisory-Services--Complex-Securities---Multiple-Locations_R3792",
+     "locationsText": "2 Locations",
+     "postedOn": "Posted 5 Days Ago",
+     "bulletFields": [
+      "R3792"
+     ]
+    },
+    {
+     "title": "Q2 2027 Off-Cycle Internship - Corporate Finance (Technology)",
+     "externalPath": "/job/Frankfurt-Germany/Q2-2027-Off-Cycle-Internship---Corporate-Finance--Technology-_R3541",
+     "locationsText": "Frankfurt, Germany",
+     "postedOn": "Posted 6 Days Ago",
+     "bulletFields": [
+      "R3541"
+     ]
+    },
+    {
+     "title": "2027 Summer Financial Analyst (Class of 2028), Corporate Valuation Advisory Services, Complex Securities - Multiple Locations",
+     "externalPath": "/job/New-York-NY-USA/XMLNAME-2027-Summer-Financial-Analyst--Class-of-2028---Corporate-Valuation-Advisory-Services--Complex-Securities---Multiple-Locations_R3632",
+     "locationsText": "2 Locations",
+     "postedOn": "Posted 9 Days Ago",
+     "bulletFields": [
+      "R3632"
+     ]
+    }
+   ]
+  }
+ ]
+}

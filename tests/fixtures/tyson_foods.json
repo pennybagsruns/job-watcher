@@ -1,0 +1,46 @@
+{
+ "source": {
+  "name": "Tyson Foods",
+  "tier": "safety",
+  "ats": "workday",
+  "tenant": "tysonfoods",
+  "hosts": [
+   "tysonfoods.wd5.myworkdayjobs.com"
+  ],
+  "site": "TSN"
+ },
+ "pages": [
+  {
+   "total": 694,
+   "jobPostings": [
+    {
+     "title": "Chopper Opr PR05 (1st Shift) Chick N Quick, Rogers - AR",
+     "externalPath": "/job/Chick-N-Quick-Plant---Rogers-Arkansas/Chopper-Opr-PR05--1st-Shift--Chick-N-Quick--Rogers---AR_R0499013-1",
+     "locationsText": "Chick-N-Quick Plant - Rogers, Arkansas",
+     "postedOn": "Posted Today",
+     "bulletFields": [
+      "R0499013"
+     ]
+    },
+    {
+     "title": "Cobb- Laying House Worker",
+     "externalPath": "/job/Grand-Meadow-Farms---Spavinaw-Oklahoma/Cobb--Laying-House-Worker_R0498896-2",
+     "locationsText": "Grand Meadow Farms - Spavinaw, Oklahoma",
+     "postedOn": "Posted Today",
+     "bulletFields": [
+      "R0498896"
+     ]
+    },
+    {
+     "title": "Dakota City-General Labor Production",
+     "externalPath": "/job/Dakota-City-Plant---Dakota-City-Nebraska/Dakota-City-General-Labor-Production_R0494025",
+     "locationsText": "Dakota City Plant - Dakota City, Nebraska",
+     "postedOn": "Posted 2 Days Ago",
+     "bulletFields": [
+      "R0494025"
+     ]
+    }
+   ]
+  }
+ ]
+}

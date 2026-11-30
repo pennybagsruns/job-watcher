@@ -1,0 +1,46 @@
+{
+ "source": {
+  "name": "Raymond James",
+  "tier": "target",
+  "ats": "workday",
+  "tenant": "raymondjames",
+  "hosts": [
+   "raymondjames.wd1.myworkdayjobs.com"
+  ],
+  "site": "RaymondJamesCareers"
+ },
+ "pages": [
+  {
+   "total": 305,
+   "jobPostings": [
+    {
+     "title": "Branch Operations Specialist-Montgomery, AL",
+     "externalPath": "/job/Montgomery-Alabama---United-States/Branch-Operations-Specialist-Montgomery--AL_R-0014011",
+     "postedOn": "Posted 2 Days Ago",
+     "bulletFields": [
+      "Montgomery, Alabama - United States",
+      "R-0014011"
+     ]
+    },
+    {
+     "title": "AI Automation Solutions Engineer",
+     "externalPath": "/job/Saint-Petersburg-Florida---United-States/AI-Automation-Solutions-Engineer_R-0013891",
+     "postedOn": "Posted 2 Days Ago",
+     "bulletFields": [
+      "Saint Petersburg, Florida - United States",
+      "R-0013891"
+     ]
+    },
+    {
+     "title": "Marketing & Administrative Coordinator",
+     "externalPath": "/job/Naperville-Illinois---United-States/Marketing---Administrative-Coordinator_R-0014010",
+     "postedOn": "Posted 2 Days Ago",
+     "bulletFields": [
+      "Naperville, Illinois - United States",
+      "R-0014010"
+     ]
+    }
+   ]
+  }
+ ]
+}

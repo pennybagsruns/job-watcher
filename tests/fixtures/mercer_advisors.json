@@ -1,0 +1,44 @@
+{
+ "source": {
+  "name": "Mercer Advisors",
+  "tier": "target",
+  "ats": "greenhouse",
+  "token": "merceradvisors"
+ },
+ "pages": [
+  {
+   "jobs": [
+    {
+     "id": 5468077008,
+     "title": "Assistant Account Manager (Encino, CA)",
+     "location": {
+      "name": "Encino"
+     },
+     "first_published": "2026-11-03T11:19:04-05:00",
+     "absolute_url": "https://job-boards.greenhouse.io/merceradvisors/jobs/5468077008",
+     "updated_at": "2026-11-05T12:34:40-05:00"
+    },
+    {
+     "id": 5382550008,
+     "title": "Associate Wealth Advisor (Denver, CO)",
+     "location": {
+      "name": "Denver (Greenwood Village); Denver (HQ)"
+     },
+     "first_published": "2026-08-07T14:14:33-04:00",
+     "absolute_url": "https://job-boards.greenhouse.io/merceradvisors/jobs/5382550008",
+     "updated_at": "2026-11-05T12:34:40-05:00"
+    },
+    {
+     "id": 5423372008,
+     "title": "Associate Wealth Advisor (Tampa, FL)",
+     "location": {
+      "name": "Tampa"
+     },
+     "first_published": "2026-09-21T14:27:26-04:00",
+     "absolute_url": "https://job-boards.greenhouse.io/merceradvisors/jobs/5423372008",
+     "updated_at": "2026-11-05T12:34:40-05:00"
+    }
+   ]
+  }
+ ]
+}

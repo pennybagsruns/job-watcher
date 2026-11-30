@@ -127,18 +127,19 @@ const JW = (() => {
   /** Areas for the location switch. Postings listed under "2 Locations" etc. can't be
       placed, so the United States view keeps them rather than hide possible US jobs. */
   const AREAS = [
+    { id: "any", name: "Anywhere", test: () => true },
     { id: "us", name: "United States", test: (l) => isUS(l) || isMultiLocation(l) },
     { id: "mine", name: "Dallas–Fort Worth + NW Arkansas", test: (l) => METROS.some((m) => m.test(l)) },
     { id: "dfw", name: "Dallas–Fort Worth", test: (l) => METROS[0].test(l) },
     { id: "nwa", name: "Northwest Arkansas", test: (l) => METROS[1].test(l) },
-    { id: "any", name: "Anywhere", test: () => true },
   ];
   const areaById = (id) => AREAS.find((a) => a.id === id) || AREAS[0];
   const areaOptions = (selected) => AREAS.map((a) =>
     `<option value="${a.id}"${a.id === selected ? " selected" : ""}>${esc(a.name)}</option>`).join("");
 
-  /** Some Workday boards return bare entries with an id and no title; lists hide them. */
+  /** Some Workday boards return bare entries with an id and no title; lists show them last. */
   const isStub = (r) => !(r.title || "").trim();
+  const titleOf = (r) => (isStub(r) ? `Title not listed (posting ${r.source_id})` : r.title);
 
   // ------------------------------------------------------------------ saved preferences (this browser)
   const Prefs = {
@@ -253,6 +254,6 @@ const JW = (() => {
 
   return { REPO_URL, load, parseCSV, dayNum, fromNum, daysBetween, dayRange, fmtDay, fmtLongDay,
            fmtRunTime, ago, fmt, plural, esc, safeUrl, METROS, isMultiLocation, isUS, AREAS, areaById,
-           areaOptions, isStub, Prefs, STAGES, Stage, stageSelect, wireStages, Shortlist,
+           areaOptions, isStub, titleOf, Prefs, STAGES, Stage, stageSelect, wireStages, Shortlist,
            starButton, wireStars, setUpdated, showOffline, showError };
 })();

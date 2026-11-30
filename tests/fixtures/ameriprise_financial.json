@@ -1,0 +1,49 @@
+{
+ "source": {
+  "name": "Ameriprise Financial",
+  "tier": "safety",
+  "ats": "workday",
+  "tenant": "ameriprise",
+  "hosts": [
+   "ameriprise.wd5.myworkdayjobs.com"
+  ],
+  "site": "Ameriprise"
+ },
+ "pages": [
+  {
+   "total": 175,
+   "jobPostings": [
+    {
+     "title": "Client Concierge",
+     "externalPath": "/job/Warrenville-Illinois/Client-Concierge_R26_4695",
+     "locationsText": "Warrenville, Illinois",
+     "postedOn": "Posted 2 Days Ago",
+     "remoteType": "On-Site",
+     "bulletFields": [
+      "R26_4695"
+     ]
+    },
+    {
+     "title": "Production Support Analyst",
+     "externalPath": "/job/Noida-Uttar-Pradesh-India/Production-Support-Analyst_R26_4120",
+     "locationsText": "Noida, Uttar Pradesh, India",
+     "postedOn": "Posted 2 Days Ago",
+     "remoteType": "Hybrid",
+     "bulletFields": [
+      "R26_4120"
+     ]
+    },
+    {
+     "title": "Team Lead - Compliance (Marketing Material Review)",
+     "externalPath": "/job/Noida-Uttar-Pradesh-India/Team-Lead---Compliance_R26_4376",
+     "locationsText": "Noida, Uttar Pradesh, India",
+     "postedOn": "Posted 3 Days Ago",
+     "remoteType": "Hybrid",
+     "bulletFields": [
+      "R26_4376"
+     ]
+    }
+   ]
+  }
+ ]
+}

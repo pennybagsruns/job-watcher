@@ -1,0 +1,46 @@
+{
+ "source": {
+  "name": "Morgan Stanley",
+  "tier": "reach",
+  "ats": "workday",
+  "tenant": "ms",
+  "hosts": [
+   "ms.wd5.myworkdayjobs.com"
+  ],
+  "site": "External"
+ },
+ "pages": [
+  {
+   "total": 1092,
+   "jobPostings": [
+    {
+     "title": "Global Financial Crime Screening Optimization & Governance Vice President",
+     "externalPath": "/job/Dallas-TX-5960/Global-Financial-Crimes-Negative-News-Vice-President_PT-JR044468-1",
+     "locationsText": "Dallas TX 5960",
+     "postedOn": "Posted 6 Days Ago",
+     "bulletFields": [
+      "PT-JR044468"
+     ]
+    },
+    {
+     "title": "VP, Department Manager- Client Onboarding",
+     "externalPath": "/job/1-New-York-Plaza/VP--Department-Manager--Client-Onboarding_PT-JR046231-2",
+     "locationsText": "1 New York Plaza",
+     "postedOn": "Posted 11 Days Ago",
+     "bulletFields": [
+      "PT-JR046231"
+     ]
+    },
+    {
+     "title": "Portfolio Management Associate",
+     "externalPath": "/job/Boston-Massachusetts-United-States-of-America/Portfolio-Management-Associate_JR037563",
+     "locationsText": "Boston, Massachusetts, United States of America",
+     "postedOn": "Posted 16 Days Ago",
+     "bulletFields": [
+      "JR037563"
+     ]
+    }
+   ]
+  }
+ ]
+}

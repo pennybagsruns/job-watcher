@@ -1,10 +1,12 @@
 """
 issue.py - open (or update) the daily GitHub Issue for the latest run.
 
-The issue is titled with the run date (YYYY-MM-DD) and lists that day's new
-and removed postings, each with a link. An issue is opened every day even if
-nothing changed. Older daily issues still open are closed. Running again on
-the same day edits that day's issue instead of opening another.
+The issue is titled with the run date (YYYY-MM-DD) and lists every one of that
+day's new and removed postings, each with a link. GitHub caps an issue body at
+65,536 characters, so on a busy day the list carries on in comments on the same
+issue. An issue is opened every day even if nothing changed. Older daily issues
+still open are closed. Running again on the same day edits that day's issue and
+replaces its continuation comments instead of opening another.
 
 Run after build.py and status.py. Needs GITHUB_TOKEN and GITHUB_REPOSITORY
 (both set automatically in GitHub Actions). Without them it just prints the
@@ -15,6 +17,7 @@ issue body (a dry run):
 import json
 import os
 import sys
+import time
 import urllib.error
 import urllib.request
 
@@ -23,7 +26,8 @@ import status as status_mod
 
 API = "https://api.github.com"
 LABEL = "daily-report"
-BODY_LIMIT = 60000   # GitHub's hard limit is 65,536 characters
+BODY_LIMIT = 60000   # GitHub's hard limit is 65,536 characters (bodies and comments)
+MARKER = "<!-- job-watcher continuation -->"   # marks comments this script owns
 
 
 # ---------------------------------------------------------------------------
@@ -45,7 +49,12 @@ def _sorted(rows):
     return sorted(rows, key=lambda r: (r["in_role"] != "true", r["employer"], r["title"], r["posting_id"]))
 
 
-def make_body(day, new, removed, status):
+def make_parts(day, new, removed, status, limit=BODY_LIMIT):
+    """Return [issue body, comment, comment, ...] listing every posting with a link.
+
+    Each part stays under `limit` characters. A list that runs past the issue body
+    continues in comments, with the section heading repeated as "(continued)".
+    """
     head = [
         f"Job watcher report for **{day}** (UTC).",
         "",
@@ -59,24 +68,35 @@ def make_body(day, new, removed, status):
         head.append(f"- Failed sources: {', '.join(failed)}")
     head += ["", "⭐ = matches my role."]
 
-    sections = [("New postings", _sorted(new)), ("Removed postings", _sorted(removed))]
-    budget = BODY_LIMIT - len("\n".join(head)) - 500
-    per_section = budget // 2
-    parts = list(head)
-    for title, rows in sections:
-        parts += ["", f"## {title} ({len(rows)})", ""]
+    note = "\n\n_The list continues in the comments below._"
+    parts, cur = [], "\n".join(head)
+    budget = limit - len(note) - len(MARKER) - 2
+
+    def add(line, section):
+        nonlocal cur
+        if len(cur) + 1 + len(line) > budget:
+            parts.append(cur)
+            cur = f"{MARKER}\n## {section} (continued)\n"
+        cur += "\n" + line
+
+    for title, rows in (("New postings", _sorted(new)), ("Removed postings", _sorted(removed))):
+        heading = f"## {title} ({len(rows)})"
+        add("", title)
+        add(heading, title)
+        add("", title)
         if not rows:
-            parts.append("_None today._")
-            continue
-        used = 0
-        for i, r in enumerate(rows):
-            line = _line(r)
-            if used + len(line) + 1 > per_section:
-                parts.append(f"- …and {len(rows) - i} more (see data/history.csv)")
-                break
-            parts.append(line)
-            used += len(line) + 1
-    return "\n".join(parts) + "\n"
+            add("_None today._", title)
+        for r in rows:
+            add(_line(r), title)
+    parts.append(cur)
+    if len(parts) > 1:
+        parts[0] += note
+    return [p + "\n" for p in parts]
+
+
+def make_body(day, new, removed, status):
+    """The issue body alone (the first part)."""
+    return make_parts(day, new, removed, status)[0]
 
 
 # ---------------------------------------------------------------------------
@@ -106,7 +126,18 @@ def list_issues(repo, token, state, per_page=100):
     return [i for i in items if "pull_request" not in i]
 
 
-def publish(repo, token, day, body):
+def list_comments(repo, token, number):
+    comments, page = [], 1
+    while True:
+        batch = gh("GET", f"/repos/{repo}/issues/{number}/comments?per_page=100&page={page}", token)
+        comments += batch
+        if len(batch) < 100:
+            return comments
+        page += 1
+
+
+def publish(repo, token, day, parts):
+    body, extra = parts[0], parts[1:]
     open_issues = list_issues(repo, token, "open")
     today = next((i for i in open_issues if i["title"] == day), None)
     if today is None:
@@ -114,15 +145,24 @@ def publish(repo, token, day, body):
         today = next((i for i in list_issues(repo, token, "all") if i["title"] == day), None)
 
     if today:
-        gh("PATCH", f"/repos/{repo}/issues/{today['number']}", token,
-           {"body": body, "state": "open"})
-        print(f"Updated issue #{today['number']} ({day})")
         number = today["number"]
+        gh("PATCH", f"/repos/{repo}/issues/{number}", token, {"body": body, "state": "open"})
+        # A rerun replaces the continuation comments this script wrote earlier.
+        for c in list_comments(repo, token, number):
+            if (c.get("body") or "").startswith(MARKER):
+                gh("DELETE", f"/repos/{repo}/issues/comments/{c['id']}", token)
+        print(f"Updated issue #{number} ({day})")
     else:
         created = gh("POST", f"/repos/{repo}/issues", token,
                      {"title": day, "body": body, "labels": [LABEL]})
-        print(f"Opened issue #{created['number']} ({day})")
         number = created["number"]
+        print(f"Opened issue #{number} ({day})")
+
+    for text in extra:
+        time.sleep(1)   # stay well under GitHub's limit on how fast content can be created
+        gh("POST", f"/repos/{repo}/issues/{number}/comments", token, {"body": text})
+    if extra:
+        print(f"Added {len(extra)} continuation comment(s) so every posting is listed")
 
     for i in open_issues:
         if i["number"] != number and i["title"] < day:
@@ -140,15 +180,16 @@ def main():
         status = json.load(f)
     rows = build.read_history()
     new, removed = status_mod.todays_changes(rows, day)
-    body = make_body(day, new, removed, status)
+    parts = make_parts(day, new, removed, status)
 
     token = os.environ.get("GITHUB_TOKEN")
     repo = os.environ.get("GITHUB_REPOSITORY")
     if not token or not repo:
-        print(f"[dry run: GITHUB_TOKEN / GITHUB_REPOSITORY not set] issue title: {day}\n")
-        print(body)
+        print(f"[dry run: GITHUB_TOKEN / GITHUB_REPOSITORY not set] issue title: {day}, "
+              f"body plus {len(parts) - 1} comment(s)\n")
+        print("\n".join(parts))
         return 0
-    publish(repo, token, day, body)
+    publish(repo, token, day, parts)
     return 0
 
 

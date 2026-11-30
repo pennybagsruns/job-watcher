@@ -1,0 +1,48 @@
+{
+ "source": {
+  "name": "Walmart",
+  "tier": "safety",
+  "ats": "workday",
+  "tenant": "walmart",
+  "hosts": [
+   "walmart.wd5.myworkdayjobs.com",
+   "walmart.wd504.myworkdayjobs.com"
+  ],
+  "site": "WalmartExternal",
+  "search": "finance"
+ },
+ "pages": [
+  {
+   "total": 2000,
+   "jobPostings": [
+    {
+     "title": "MANAGER, FINANCE",
+     "externalPath": "/job/IN-KA-BANGALORE-Home-Office-Building-10/MANAGER--FINANCE_R-2663151",
+     "locationsText": "IN KA BANGALORE Home Office Building 10",
+     "postedOn": "Posted 30+ Days Ago",
+     "bulletFields": [
+      "R-2663151"
+     ]
+    },
+    {
+     "title": "Director, Finance",
+     "externalPath": "/job/USA-Purpose-Building-AR-Bentonville-Home-Office/Director--Finance_R-2704182",
+     "locationsText": "(USA) Purpose Building AR Bentonville Home Office",
+     "postedOn": "Posted 10 Days Ago",
+     "bulletFields": [
+      "R-2704182"
+     ]
+    },
+    {
+     "title": "Manager, Finance - Marketplace",
+     "externalPath": "/job/USA-Main-Home-Office-Building-AR-BENTONVILLE-Home-Office/Manager--Finance---Marketplace_R-2671075",
+     "locationsText": "(USA) Main Home Office Building AR BENTONVILLE Home Office",
+     "postedOn": "Posted 23 Days Ago",
+     "bulletFields": [
+      "R-2671075"
+     ]
+    }
+   ]
+  }
+ ]
+}

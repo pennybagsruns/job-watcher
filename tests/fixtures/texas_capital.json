@@ -1,0 +1,46 @@
+{
+ "source": {
+  "name": "Texas Capital",
+  "tier": "target",
+  "ats": "workday",
+  "tenant": "texascapitalbank",
+  "hosts": [
+   "texascapitalbank.wd12.myworkdayjobs.com"
+  ],
+  "site": "Careers"
+ },
+ "pages": [
+  {
+   "total": 108,
+   "jobPostings": [
+    {
+     "title": "Loan Operations – Syndication/Specialty Loan Servicer",
+     "externalPath": "/job/Richardson-TX/Loan-Operations---Syndication-Specialty-Loan-Servicer_JR106214",
+     "locationsText": "Richardson, TX",
+     "postedOn": "Posted 4 Days Ago",
+     "bulletFields": [
+      "JR106214"
+     ]
+    },
+    {
+     "title": "Loan Operations Commercial Real Estate Funder / Servicer",
+     "externalPath": "/job/Richardson-TX/Loan-Operations-Commercial-Real-Estate-Funder---Servicer_JR106332",
+     "locationsText": "Richardson, TX",
+     "postedOn": "Posted 4 Days Ago",
+     "bulletFields": [
+      "JR106332"
+     ]
+    },
+    {
+     "title": "Loan Operations – Funding & Flood Compliance Analyst",
+     "externalPath": "/job/Richardson-TX/Loan-Operations---Funding---Flood-Compliance-Analyst_JR106409-1",
+     "locationsText": "Richardson, TX",
+     "postedOn": "Posted 4 Days Ago",
+     "bulletFields": [
+      "JR106409"
+     ]
+    }
+   ]
+  }
+ ]
+}

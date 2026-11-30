@@ -1,0 +1,49 @@
+{
+ "source": {
+  "name": "Wells Fargo",
+  "tier": "target",
+  "ats": "workday",
+  "tenant": "wf",
+  "hosts": [
+   "wf.wd1.myworkdayjobs.com"
+  ],
+  "site": "WellsFargoJobs"
+ },
+ "pages": [
+  {
+   "total": 1239,
+   "jobPostings": [
+    {
+     "title": "Roving Personal Banker for Downtown / Inner Loop",
+     "externalPath": "/job/HOUSTON-TX/Roving-Personal-Banker-for-Downtown---Inner-Loop_R-588925",
+     "locationsText": "HOUSTON, TX",
+     "postedOn": "Posted Today",
+     "bulletFields": [
+      "R-588925",
+      "Posting End Date: 12/02/2026"
+     ]
+    },
+    {
+     "title": "Teller Bilingual Enterprise Westgate",
+     "externalPath": "/job/ENTERPRISE-AL/Teller-Bilingual-Enterprise-Westgate_R-582848-1",
+     "locationsText": "ENTERPRISE, AL",
+     "postedOn": "Posted Today",
+     "bulletFields": [
+      "R-582848",
+      "Posting End Date: 12/04/2026"
+     ]
+    },
+    {
+     "title": "Teller Part Time Edgewater",
+     "externalPath": "/job/BILOXI-MS/Teller-Part-Time-Edgewater_R-582690",
+     "locationsText": "BILOXI, MS",
+     "postedOn": "Posted Today",
+     "bulletFields": [
+      "R-582690",
+      "Posting End Date: 12/04/2026"
+     ]
+    }
+   ]
+  }
+ ]
+}

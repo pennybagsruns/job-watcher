@@ -1,0 +1,49 @@
+{
+ "source": {
+  "name": "Capital One",
+  "tier": "target",
+  "ats": "workday",
+  "tenant": "capitalone",
+  "hosts": [
+   "capitalone.wd12.myworkdayjobs.com"
+  ],
+  "site": "Capital_One"
+ },
+ "pages": [
+  {
+   "total": 2054,
+   "jobPostings": [
+    {
+     "title": "Senior Associate, Project Manager",
+     "externalPath": "/job/McLean-VA/Senior-Associate--Project-Manager_R1003485-2",
+     "timeType": "Full time",
+     "locationsText": "McLean, VA",
+     "postedOn": "Posted Today",
+     "bulletFields": [
+      "R1003485"
+     ]
+    },
+    {
+     "title": "Senior Manager, Product Manager-Data Analysis & Governance",
+     "externalPath": "/job/New-York-NY/Senior-Manager--Product-Manager-Data-Analysis---Governance_R1000907-1",
+     "timeType": "Full time",
+     "locationsText": "3 Locations",
+     "postedOn": "Posted Yesterday",
+     "bulletFields": [
+      "R1000907"
+     ]
+    },
+    {
+     "title": "AI Engineer 4 (AI Foundations)",
+     "externalPath": "/job/San-Jose-CA/AI-Engineer-4--AI-Foundations-_R1001853-1",
+     "timeType": "Full time",
+     "locationsText": "5 Locations",
+     "postedOn": "Posted 2 Days Ago",
+     "bulletFields": [
+      "R1001853"
+     ]
+    }
+   ]
+  }
+ ]
+}
