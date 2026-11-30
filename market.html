@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Job Watcher: market report</title>
+<meta name="description" content="What the posting history says about the finance job market.">
+<meta name="theme-color" content="#123a2d">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="./">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#eaf2ee"/><rect x="7" y="17" width="4" height="8" rx="1" fill="#123a2d"/><rect x="14" y="12" width="4" height="13" rx="1" fill="#123a2d"/><rect x="21" y="7" width="4" height="18" rx="1" fill="#123a2d"/></svg>
+      Job Watcher
+    </a>
+    <nav class="tabs" aria-label="Pages">
+      <a href="./">Today</a>
+      <a href="browse.html">Browse</a>
+      <a href="market.html" aria-current="page">Market</a>
+    </nav>
+    <div class="topbar-meta">
+      <span id="nav-updated"></span>
+      <button type="button" id="install-btn" class="install-btn" hidden>Install app</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+    <section class="page-head">
+      <h1>The market so far</h1>
+      <p id="market-intro">Reading the history file…</p>
+    </section>
+    <div id="report"></div>
+  </div>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <p>Open postings from 19 employer job boards, collected every day by GitHub Actions. Every number is computed in your browser from <a href="data/history.csv">history.csv</a> and <a href="data/status.json">status.json</a>. <a href="https://github.com/pennybagsruns/job-watcher">Source on GitHub</a>.</p>
+  </div>
+</footer>
+<script src="assets/common.js"></script>
+<script src="assets/charts.js"></script>
+<script src="assets/market.js"></script>
+</body>
+</html>

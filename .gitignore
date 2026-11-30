@@ -1,4 +1,7 @@
 __pycache__/
+.pytest_cache/
+# Claude Code's local settings for this computer
+.claude/
 # half-written day folder left behind if fetch.py is interrupted
 data/raw/*.tmp/
 # half-written history.csv / status.json if build.py or status.py is interrupted

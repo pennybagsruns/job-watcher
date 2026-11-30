@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Job Watcher: browse open postings</title>
+<meta name="description" content="Search and filter every open posting, and star the ones to apply to.">
+<meta name="theme-color" content="#123a2d">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="./">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#eaf2ee"/><rect x="7" y="17" width="4" height="8" rx="1" fill="#123a2d"/><rect x="14" y="12" width="4" height="13" rx="1" fill="#123a2d"/><rect x="21" y="7" width="4" height="18" rx="1" fill="#123a2d"/></svg>
+      Job Watcher
+    </a>
+    <nav class="tabs" aria-label="Pages">
+      <a href="./">Today</a>
+      <a href="browse.html" aria-current="page">Browse</a>
+      <a href="market.html">Market</a>
+    </nav>
+    <div class="topbar-meta">
+      <span id="nav-updated"></span>
+      <button type="button" id="install-btn" class="install-btn" hidden>Install app</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+    <section class="page-head">
+      <h1>Open postings</h1>
+      <p>Every posting still listed on its employer's job board. Star a posting to keep it on your shortlist; the shortlist is saved in this browser.</p>
+    </section>
+
+    <form class="filters" id="filters" role="search" onsubmit="return false">
+      <div class="field">
+        <span id="scope-label">Show</span>
+        <div class="segmented" role="group" aria-labelledby="scope-label">
+          <button type="button" data-scope="role" aria-pressed="true">My role</button>
+          <button type="button" data-scope="all" aria-pressed="false">All postings</button>
+        </div>
+      </div>
+      <label class="field grow"><span>Search titles</span>
+        <input type="search" id="q" placeholder="e.g. wealth, FP&amp;A, analyst" autocomplete="off"></label>
+      <label class="field"><span>Employer</span>
+        <select id="employer"><option value="">All employers</option></select></label>
+      <label class="field"><span>Area</span>
+        <select id="area"></select></label>
+      <label class="field"><span>Location</span>
+        <input type="text" id="location" list="location-list" placeholder="City or state" autocomplete="off">
+        <datalist id="location-list"></datalist></label>
+      <label class="field"><span>Days open</span>
+        <select id="days">
+          <option value="">Any</option>
+          <option value="0">New today</option>
+          <option value="3">3 days or fewer</option>
+          <option value="7">7 days or fewer</option>
+          <option value="14">14 days or fewer</option>
+          <option value="15+">More than 14 days</option>
+        </select></label>
+      <label class="field"><span>Sort by first seen</span>
+        <select id="sort">
+          <option value="new">Newest first</option>
+          <option value="old">Oldest first</option>
+        </select></label>
+      <label class="toggle"><input type="checkbox" id="starred"> Starred only</label>
+    </form>
+    <div class="quick" id="quick">
+      <span id="saved-note">Your filters are saved in this browser.</span>
+      <button type="button" class="link-btn" id="clear">Reset filters</button>
+    </div>
+
+    <p class="result-count" id="count" aria-live="polite">Loading…</p>
+    <table class="results">
+      <thead><tr><th><span class="visually-hidden">Star</span></th><th>Posting</th><th>Location</th><th>First seen</th><th class="days-head">Days open</th><th><span class="visually-hidden">Apply</span></th></tr></thead>
+      <tbody id="results"></tbody>
+    </table>
+    <button type="button" class="more-btn" id="more" hidden>Show 100 more</button>
+  </div>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <p>Open postings from 19 employer job boards, collected every day by GitHub Actions. Every number is computed in your browser from <a href="data/history.csv">history.csv</a> and <a href="data/status.json">status.json</a>. <a href="https://github.com/pennybagsruns/job-watcher">Source on GitHub</a>.</p>
+  </div>
+</footer>
+<script src="assets/common.js"></script>
+<script src="assets/browse.js"></script>
+</body>
+</html>
