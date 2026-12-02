@@ -1,55 +1,55 @@
 {
-  "run_time": "2026-11-30T20:06:46Z",
+  "run_time": "2026-12-02T02:55:03Z",
   "first_run_date": "2026-11-16",
-  "days_with_success": 14,
-  "open": 10524,
-  "new_today": 315,
-  "removed_today": 700,
+  "days_with_success": 15,
+  "open": 10530,
+  "new_today": 44,
+  "removed_today": 54,
   "sources": [
     {
       "name": "Morgan Stanley",
-      "ok": true,
-      "count": 1087
+      "ok": false,
+      "count": 0
     },
     {
       "name": "JPMorganChase",
       "ok": true,
-      "count": 915
+      "count": 921
     },
     {
       "name": "Houlihan Lokey (Campus)",
-      "ok": true,
-      "count": 44
+      "ok": false,
+      "count": 0
     },
     {
       "name": "Houlihan Lokey (Lateral)",
-      "ok": true,
-      "count": 91
+      "ok": false,
+      "count": 0
     },
     {
       "name": "Fidelity Investments",
-      "ok": true,
-      "count": 841
+      "ok": false,
+      "count": 0
     },
     {
       "name": "Northern Trust",
-      "ok": true,
-      "count": 615
+      "ok": false,
+      "count": 0
     },
     {
       "name": "Raymond James",
-      "ok": true,
-      "count": 301
+      "ok": false,
+      "count": 0
     },
     {
       "name": "Wells Fargo",
-      "ok": true,
-      "count": 1083
+      "ok": false,
+      "count": 0
     },
     {
       "name": "Texas Capital",
-      "ok": true,
-      "count": 109
+      "ok": false,
+      "count": 0
     },
     {
       "name": "Mercer Advisors",
@@ -63,38 +63,38 @@
     },
     {
       "name": "Capital One",
-      "ok": true,
-      "count": 2028
+      "ok": false,
+      "count": 0
     },
     {
       "name": "Walmart",
-      "ok": true,
-      "count": 2000
+      "ok": false,
+      "count": 0
     },
     {
       "name": "Tyson Foods",
-      "ok": true,
-      "count": 624
+      "ok": false,
+      "count": 0
     },
     {
       "name": "J.B. Hunt",
-      "ok": true,
-      "count": 405
+      "ok": false,
+      "count": 0
     },
     {
       "name": "Ameriprise Financial",
-      "ok": true,
-      "count": 179
+      "ok": false,
+      "count": 0
     },
     {
       "name": "Allworth Financial",
       "ok": true,
-      "count": 20
+      "count": 19
     },
     {
       "name": "Farther",
       "ok": true,
-      "count": 37
+      "count": 38
     },
     {
       "name": "Bellwether",
