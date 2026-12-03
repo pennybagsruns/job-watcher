@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-02T02:55:03Z",
+  "run_time": "2026-12-03T07:43:17Z",
   "first_run_date": "2026-11-16",
-  "days_with_success": 15,
-  "open": 10530,
-  "new_today": 44,
-  "removed_today": 54,
+  "days_with_success": 16,
+  "open": 10531,
+  "new_today": 34,
+  "removed_today": 42,
   "sources": [
     {
       "name": "Morgan Stanley",
@@ -14,7 +14,7 @@
     {
       "name": "JPMorganChase",
       "ok": true,
-      "count": 921
+      "count": 918
     },
     {
       "name": "Houlihan Lokey (Campus)",
@@ -54,7 +54,7 @@
     {
       "name": "Mercer Advisors",
       "ok": true,
-      "count": 100
+      "count": 104
     },
     {
       "name": "Brighton Jones",
