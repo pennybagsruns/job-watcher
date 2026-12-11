@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-11",
+  "run_at": "2026-12-11T23:40:30+00:00",
+  "results": [
+    {
+      "name": "Morgan Stanley",
+      "slug": "morgan_stanley",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 429: Too Many Requests",
+      "seconds": 13.1
+    },
+    {
+      "name": "JPMorganChase",
+      "slug": "jpmorganchase",
+      "ats": "oracle",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 403: Forbidden",
+      "seconds": 16.8
+    },
+    {
+      "name": "Houlihan Lokey (Campus)",
+      "slug": "houlihan_lokey_campus",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 429: Too Many Requests",
+      "seconds": 8.3
+    },
+    {
+      "name": "Houlihan Lokey (Lateral)",
+      "slug": "houlihan_lokey_lateral",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 429: Too Many Requests",
+      "seconds": 7.3
+    },
+    {
+      "name": "Fidelity Investments",
+      "slug": "fidelity_investments",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 429: Too Many Requests",
+      "seconds": 7.3
+    },
+    {
+      "name": "Northern Trust",
+      "slug": "northern_trust",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 429: Too Many Requests",
+      "seconds": 8.3
+    },
+    {
+      "name": "Raymond James",
+      "slug": "raymond_james",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 429: Too Many Requests",
+      "seconds": 7.3
+    },
+    {
+      "name": "Wells Fargo",
+      "slug": "wells_fargo",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 429: Too Many Requests",
+      "seconds": 25.8
+    },
+    {
+      "name": "Texas Capital",
+      "slug": "texas_capital",
+      "ats": "workday",
+      "ok": true,
+      "count": 116,
+      "error": null,
+      "seconds": 5.0
+    },
+    {
+      "name": "Mercer Advisors",
+      "slug": "mercer_advisors",
+      "ats": "greenhouse",
+      "ok": true,
+      "count": 99,
+      "error": null,
+      "seconds": 0.1
+    },
+    {
+      "name": "Brighton Jones",
+      "slug": "brighton_jones",
+      "ats": "lever",
+      "ok": true,
+      "count": 36,
+      "error": null,
+      "seconds": 0.4
+    },
+    {
+      "name": "Capital One",
+      "slug": "capital_one",
+      "ats": "workday",
+      "ok": true,
+      "count": 2081,
+      "error": null,
+      "seconds": 62.0
+    },
+    {
+      "name": "Walmart",
+      "slug": "walmart",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 429: Too Many Requests",
+      "seconds": 34.6
+    },
+    {
+      "name": "Tyson Foods",
+      "slug": "tyson_foods",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 429: Too Many Requests",
+      "seconds": 8.6
+    },
+    {
+      "name": "J.B. Hunt",
+      "slug": "j_b_hunt",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 422: Unprocessable Entity",
+      "seconds": 23.7
+    },
+    {
+      "name": "Ameriprise Financial",
+      "slug": "ameriprise_financial",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 429: Too Many Requests",
+      "seconds": 12.5
+    },
+    {
+      "name": "Allworth Financial",
+      "slug": "allworth_financial",
+      "ats": "greenhouse",
+      "ok": true,
+      "count": 20,
+      "error": null,
+      "seconds": 0.1
+    },
+    {
+      "name": "Farther",
+      "slug": "farther",
+      "ats": "greenhouse",
+      "ok": true,
+      "count": 37,
+      "error": null,
+      "seconds": 0.1
+    },
+    {
+      "name": "Bellwether",
+      "slug": "bellwether",
+      "ats": "lever",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "seconds": 0.8
+    }
+  ]
+}
