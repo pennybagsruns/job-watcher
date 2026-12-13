@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-12T22:26:23Z",
+  "run_time": "2026-12-13T21:54:41Z",
   "first_run_date": "2026-11-16",
-  "days_with_success": 25,
-  "open": 10540,
-  "new_today": 10,
-  "removed_today": 44,
+  "days_with_success": 26,
+  "open": 10544,
+  "new_today": 7,
+  "removed_today": 5,
   "sources": [
     {
       "name": "Morgan Stanley",
@@ -14,12 +14,12 @@
     {
       "name": "JPMorganChase",
       "ok": true,
-      "count": 873
+      "count": 874
     },
     {
       "name": "Houlihan Lokey (Campus)",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 52
     },
     {
       "name": "Houlihan Lokey (Lateral)",
@@ -64,7 +64,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "count": 2077
+      "count": 2074
     },
     {
       "name": "Walmart",
