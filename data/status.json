@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-13T21:54:41Z",
+  "run_time": "2026-12-15T02:03:59Z",
   "first_run_date": "2026-11-16",
-  "days_with_success": 26,
-  "open": 10544,
-  "new_today": 7,
-  "removed_today": 5,
+  "days_with_success": 27,
+  "open": 10556,
+  "new_today": 74,
+  "removed_today": 79,
   "sources": [
     {
       "name": "Morgan Stanley",
@@ -14,12 +14,12 @@
     {
       "name": "JPMorganChase",
       "ok": true,
-      "count": 874
+      "count": 878
     },
     {
       "name": "Houlihan Lokey (Campus)",
-      "ok": true,
-      "count": 52
+      "ok": false,
+      "count": 0
     },
     {
       "name": "Houlihan Lokey (Lateral)",
@@ -54,7 +54,7 @@
     {
       "name": "Mercer Advisors",
       "ok": true,
-      "count": 99
+      "count": 98
     },
     {
       "name": "Brighton Jones",
@@ -64,7 +64,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "count": 2074
+      "count": 2085
     },
     {
       "name": "Walmart",
@@ -89,12 +89,12 @@
     {
       "name": "Allworth Financial",
       "ok": true,
-      "count": 20
+      "count": 19
     },
     {
       "name": "Farther",
       "ok": true,
-      "count": 37
+      "count": 36
     },
     {
       "name": "Bellwether",
