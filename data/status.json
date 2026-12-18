@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-17T13:22:56Z",
+  "run_time": "2026-12-18T12:59:28Z",
   "first_run_date": "2026-11-16",
-  "days_with_success": 29,
-  "open": 10552,
-  "new_today": 25,
-  "removed_today": 38,
+  "days_with_success": 30,
+  "open": 10528,
+  "new_today": 41,
+  "removed_today": 72,
   "sources": [
     {
       "name": "Morgan Stanley",
@@ -49,12 +49,12 @@
     {
       "name": "Texas Capital",
       "ok": true,
-      "count": 111
+      "count": 108
     },
     {
       "name": "Mercer Advisors",
       "ok": true,
-      "count": 103
+      "count": 104
     },
     {
       "name": "Brighton Jones",
@@ -64,7 +64,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "count": 2079
+      "count": 2057
     },
     {
       "name": "Walmart",
