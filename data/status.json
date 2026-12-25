@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-24T14:03:48Z",
+  "run_time": "2026-12-25T14:01:35Z",
   "first_run_date": "2026-11-16",
-  "days_with_success": 36,
-  "open": 10407,
-  "new_today": 14,
-  "removed_today": 22,
+  "days_with_success": 37,
+  "open": 10398,
+  "new_today": 4,
+  "removed_today": 13,
   "sources": [
     {
       "name": "Morgan Stanley",
@@ -18,8 +18,8 @@
     },
     {
       "name": "Houlihan Lokey (Campus)",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 32
     },
     {
       "name": "Houlihan Lokey (Lateral)",
@@ -54,7 +54,7 @@
     {
       "name": "Mercer Advisors",
       "ok": true,
-      "count": 100
+      "count": 99
     },
     {
       "name": "Brighton Jones",
@@ -64,7 +64,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "count": 1984
+      "count": 1976
     },
     {
       "name": "Walmart",
