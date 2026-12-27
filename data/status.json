@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-26T13:23:15Z",
+  "run_time": "2026-12-27T13:33:49Z",
   "first_run_date": "2026-11-16",
-  "days_with_success": 38,
-  "open": 10396,
-  "new_today": 0,
-  "removed_today": 2,
+  "days_with_success": 39,
+  "open": 10383,
+  "new_today": 14,
+  "removed_today": 29,
   "sources": [
     {
       "name": "Morgan Stanley",
@@ -13,8 +13,8 @@
     },
     {
       "name": "JPMorganChase",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 853
     },
     {
       "name": "Houlihan Lokey (Campus)",
