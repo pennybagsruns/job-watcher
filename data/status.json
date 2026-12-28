@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-27T13:33:49Z",
+  "run_time": "2026-12-28T16:56:01Z",
   "first_run_date": "2026-11-16",
-  "days_with_success": 39,
-  "open": 10383,
+  "days_with_success": 40,
+  "open": 10373,
   "new_today": 14,
-  "removed_today": 29,
+  "removed_today": 25,
   "sources": [
     {
       "name": "Morgan Stanley",
@@ -64,7 +64,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "count": 1974
+      "count": 1964
     },
     {
       "name": "Walmart",
